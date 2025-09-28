@@ -1,0 +1,208 @@
+<div className="main_fs">
+  <div className="time">
+    <p className="d">Days</p>
+    <p className="d">Hours</p>
+    <p className="d">Minutes</p>
+    <p className="d">Seconds</p>
+  </div>
+  <div className="t">
+    <p className="t_d">03 <span className="t__dots">:</span></p>
+    <p className="t_d">23 <span className="t__dots">:</span></p>
+    <p className="t_d">29 <span className="t__dots">:</span></p>
+    <p className="t_d">56</p>
+  </div>
+</div>
+
+.main { display: flex; align-items: flex-start; gap: 20px; } .d { display: flex;
+flex-direction: column; align-items: center; } .t_c { font-size: 14px;
+font-weight: 400; color: #333; } .t { font-size: 32px; font-weight: bold; }
+.dots { font-size: 32px; line-height: 1; align-self: flex-end; /* aligns to
+bottom of the stack */ margin-top: 30px; /* move it downward */ }
+
+<i className="ri-heart-line"></i>
+<i className="ri-eye-line"></i>
+
+<i class="ri-star-line"></i>
+
+
+
+<div className="card__body">
+  <p className="same_card_p">HAVIT HV-G92 Gamepad</p>
+  <p className="same_card_price">
+    $120 <span className="same_cut_price">$160</span>
+  </p>
+  <div className="same_rating">
+    <i className="ri-star-line"></i>
+    <i className="ri-star-line"></i>
+    <i className="ri-star-line"></i>
+    <i className="ri-star-line"></i>
+    <i className="ri-star-line"></i>
+    (88)
+  </div>
+</div>
+
+
+
+<!--  -->
+<div className="col-lg-2">
+              <div className="images__row">
+                <img className="prod__ima" src={g__1} />
+                <img className="prod__ima" src={g__2} />
+                <img className="prod__ima" src={g__3} />
+                <img className="prod__ima" src={g__4} />
+              </div>
+            </div>
+            <div className="col-lg-5">
+              <div className="click__img">
+                <img src={g__5} className="click__image" />
+              </div>
+            </div>
+
+<!--  -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+import React, { useRef } from 'react';
+
+
+import img1 from '../assets/img1.jpg';
+import img2 from '../assets/img2.jpg';
+import img3 from '../assets/img3.jpg';
+
+const ProductGallery = () => {
+  const [thumbsSwiper, setThumbsSwiper] = React.useState(null);
+
+  const images = [img1, img2, img3];
+
+  return (
+    <div className="row">
+      
+    </div>
+  );
+};
+
+export default ProductGallery;
+
+<!--  -->
+
+
+
+
+
+
+import React, { useRef, useState } from 'react';
+// Import Swiper React components
+import { Swiper, SwiperSlide } from 'swiper/react';
+
+// Import Swiper styles
+import 'swiper/css';
+import 'swiper/css/free-mode';
+import 'swiper/css/navigation';
+import 'swiper/css/thumbs';
+
+import './styles.css';
+
+// import required modules
+import { FreeMode, Navigation, Thumbs } from 'swiper/modules';
+
+export default function App() {
+  const [thumbsSwiper, setThumbsSwiper] = useState(null);
+
+  return (
+    <>
+      <Swiper
+        style={{
+          '--swiper-navigation-color': '#fff',
+          '--swiper-pagination-color': '#fff',
+        }}
+        spaceBetween={10}
+        navigation={true}
+        thumbs={{ swiper: thumbsSwiper }}
+        modules={[FreeMode, Navigation, Thumbs]}
+        className="mySwiper2"
+      >
+        <SwiperSlide>
+          <img src="https://swiperjs.com/demos/images/nature-1.jpg" />
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src="https://swiperjs.com/demos/images/nature-2.jpg" />
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src="https://swiperjs.com/demos/images/nature-3.jpg" />
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src="https://swiperjs.com/demos/images/nature-4.jpg" />
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src="https://swiperjs.com/demos/images/nature-5.jpg" />
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src="https://swiperjs.com/demos/images/nature-6.jpg" />
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src="https://swiperjs.com/demos/images/nature-7.jpg" />
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src="https://swiperjs.com/demos/images/nature-8.jpg" />
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src="https://swiperjs.com/demos/images/nature-9.jpg" />
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src="https://swiperjs.com/demos/images/nature-10.jpg" />
+        </SwiperSlide>
+      </Swiper>
+      <Swiper
+        onSwiper={setThumbsSwiper}
+        spaceBetween={10}
+        slidesPerView={4}
+        freeMode={true}
+        watchSlidesProgress={true}
+        modules={[FreeMode, Navigation, Thumbs]}
+        className="mySwiper"
+      >
+        <SwiperSlide>
+          <img src="https://swiperjs.com/demos/images/nature-1.jpg" />
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src="https://swiperjs.com/demos/images/nature-2.jpg" />
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src="https://swiperjs.com/demos/images/nature-3.jpg" />
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src="https://swiperjs.com/demos/images/nature-4.jpg" />
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src="https://swiperjs.com/demos/images/nature-5.jpg" />
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src="https://swiperjs.com/demos/images/nature-6.jpg" />
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src="https://swiperjs.com/demos/images/nature-7.jpg" />
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src="https://swiperjs.com/demos/images/nature-8.jpg" />
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src="https://swiperjs.com/demos/images/nature-9.jpg" />
+        </SwiperSlide>
+        <SwiperSlide>
+          <img src="https://swiperjs.com/demos/images/nature-10.jpg" />
+        </SwiperSlide>
+      </Swiper>
+    </>
+  );
+}

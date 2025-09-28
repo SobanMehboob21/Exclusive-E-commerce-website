@@ -1,0 +1,132 @@
+.header-info {
+  background-color: #000000;
+  padding: 12px 0;
+}
+.header-info .header-line {
+  text-align: center;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 400;
+}
+.header-info .header-line a {
+  color: #ffff;
+  font-size: 14px;
+  font-weight: bold;
+  margin-left: 10px;
+}
+.header-info .language {
+  text-align: end;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 400;
+}
+/*  */
+.header {
+  border-bottom: 0.5px solid #cfcfcf;
+  padding: 40px 0 15px 0;
+}
+
+.header .logo {
+  width: 50%;
+}
+.header .header-items {
+  margin-top: 6px;
+}
+.header .header-items ul {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.header .header-items ul li .header_link {
+  text-decoration: none;
+  color: #000000;
+  font-size: 16px;
+  font-weight: 400;
+}
+.header .header-items ul li .header_link:hover {
+  text-decoration: underline;
+}
+.header .more {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  gap: 20px;
+}
+.header .header__input {
+  position: relative;
+}
+
+.header .header__input .h_input {
+  padding: 10px 40px 10px 15px;
+  background-color: #f5f5f5;
+  border: none;
+  border-radius: 5px;
+  color: #000000;
+}
+.header .header__input::placeholder {
+  color: #cfcfcf;
+}
+.header .header__input i {
+  position: absolute;
+  right: 4%;
+  top: 15%;
+  font-size: 22px;
+}
+.header .more .icon_link {
+  text-decoration: none;
+  color: #000000;
+}
+.header .more .icon_link:hover{
+  color: #db4444;
+}
+.header .more i {
+  font-size: 20px;
+}
+.header .more .h__avatar__btn {
+  border: none;
+  border-radius: 50px;
+  background-color: #db4444;
+  color: #ffffff;
+  padding: 1px 6px;
+}
+/*  */
+.h__avatar__btn {
+  position: relative;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.dropdown__menu {
+  position: absolute;
+  top: 125%;
+  right: 0;
+  padding: 10px 0;
+  width: 234px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  z-index: 999;
+  background: rgba(0, 0, 0, 0.04);
+  backdrop-filter: blur(75px);
+ 
+  border-radius: 4px;
+}
+
+.dropdown__menu li {
+  padding: 8px 16px;
+  
+  cursor: pointer;
+}
+ 
+.dropdown__menu li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 400;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.dropdown__menu li:hover {
+  background-color: #cfcfcf;
+}
